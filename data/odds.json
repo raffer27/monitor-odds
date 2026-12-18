@@ -1,62 +1,5 @@
 [
   {
-    "timestamp": "2026-10-14T22:59:49.367Z",
-    "sportKey": "soccer_conmebol_copa_sudamericana",
-    "jogos": 3,
-    "topMomentos": [
-      {
-        "jogo": "Clube Atlético Mineiro x Montevideo City Torque",
-        "comeco": "2026-10-14T22:00:00Z",
-        "casa": "Smarkets",
-        "mercado": "h2h_lay",
-        "selecao": "Montevideo City Torque",
-        "odd": 500,
-        "chanceImplicita": 0.002,
-        "chanceBaixa": true
-      },
-      {
-        "jogo": "Clube Atlético Mineiro x Montevideo City Torque",
-        "comeco": "2026-10-14T22:00:00Z",
-        "casa": "Betfair",
-        "mercado": "h2h_lay",
-        "selecao": "Montevideo City Torque",
-        "odd": 410,
-        "chanceImplicita": 0.0024390243902439024,
-        "chanceBaixa": true
-      },
-      {
-        "jogo": "Clube Atlético Mineiro x Montevideo City Torque",
-        "comeco": "2026-10-14T22:00:00Z",
-        "casa": "Betfair",
-        "mercado": "h2h_lay",
-        "selecao": "Montevideo City Torque",
-        "odd": 410,
-        "chanceImplicita": 0.0024390243902439024,
-        "chanceBaixa": true
-      },
-      {
-        "jogo": "Clube Atlético Mineiro x Montevideo City Torque",
-        "comeco": "2026-10-14T22:00:00Z",
-        "casa": "Paddy Power",
-        "mercado": "h2h",
-        "selecao": "Montevideo City Torque",
-        "odd": 276,
-        "chanceImplicita": 0.0036231884057971015,
-        "chanceBaixa": true
-      },
-      {
-        "jogo": "Clube Atlético Mineiro x Montevideo City Torque",
-        "comeco": "2026-10-14T22:00:00Z",
-        "casa": "Smarkets",
-        "mercado": "h2h",
-        "selecao": "Montevideo City Torque",
-        "odd": 270.27,
-        "chanceImplicita": 0.0037000037000037003,
-        "chanceBaixa": true
-      }
-    ]
-  },
-  {
     "timestamp": "2026-10-15T03:32:09.723Z",
     "sportKey": "soccer_conmebol_copa_sudamericana",
     "jogos": 2,
@@ -7654,6 +7597,12 @@
   },
   {
     "timestamp": "2026-12-18T04:14:28.119Z",
+    "sportKey": "soccer_conmebol_copa_sudamericana",
+    "jogos": 0,
+    "topMomentos": []
+  },
+  {
+    "timestamp": "2026-12-18T14:44:05.865Z",
     "sportKey": "soccer_conmebol_copa_sudamericana",
     "jogos": 0,
     "topMomentos": []
