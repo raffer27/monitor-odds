@@ -1,62 +1,5 @@
 [
   {
-    "timestamp": "2026-10-24T03:35:06.044Z",
-    "sportKey": "soccer_conmebol_copa_sudamericana",
-    "jogos": 1,
-    "topMomentos": [
-      {
-        "jogo": "Clube Atlético Mineiro x Boca Juniors",
-        "comeco": "2026-11-21T00:00:00Z",
-        "casa": "1xBet",
-        "mercado": "h2h",
-        "selecao": "Draw",
-        "odd": 3.25,
-        "chanceImplicita": 0.3076923076923077,
-        "chanceBaixa": true
-      },
-      {
-        "jogo": "Clube Atlético Mineiro x Boca Juniors",
-        "comeco": "2026-11-21T00:00:00Z",
-        "casa": "Coolbet",
-        "mercado": "h2h",
-        "selecao": "Draw",
-        "odd": 3.05,
-        "chanceImplicita": 0.3278688524590164,
-        "chanceBaixa": true
-      },
-      {
-        "jogo": "Clube Atlético Mineiro x Boca Juniors",
-        "comeco": "2026-11-21T00:00:00Z",
-        "casa": "Unibet (NL)",
-        "mercado": "h2h",
-        "selecao": "Draw",
-        "odd": 3,
-        "chanceImplicita": 0.3333333333333333,
-        "chanceBaixa": true
-      },
-      {
-        "jogo": "Clube Atlético Mineiro x Boca Juniors",
-        "comeco": "2026-11-21T00:00:00Z",
-        "casa": "Paddy Power",
-        "mercado": "h2h",
-        "selecao": "Draw",
-        "odd": 3,
-        "chanceImplicita": 0.3333333333333333,
-        "chanceBaixa": true
-      },
-      {
-        "jogo": "Clube Atlético Mineiro x Boca Juniors",
-        "comeco": "2026-11-21T00:00:00Z",
-        "casa": "Nordic Bet",
-        "mercado": "h2h",
-        "selecao": "Draw",
-        "odd": 2.92,
-        "chanceImplicita": 0.3424657534246575,
-        "chanceBaixa": true
-      }
-    ]
-  },
-  {
     "timestamp": "2026-10-24T08:41:43.966Z",
     "sportKey": "soccer_conmebol_copa_sudamericana",
     "jogos": 1,
@@ -5665,6 +5608,12 @@
   },
   {
     "timestamp": "2026-12-30T16:04:57.069Z",
+    "sportKey": "soccer_conmebol_copa_sudamericana",
+    "jogos": 0,
+    "topMomentos": []
+  },
+  {
+    "timestamp": "2026-12-30T21:50:29.045Z",
     "sportKey": "soccer_conmebol_copa_sudamericana",
     "jogos": 0,
     "topMomentos": []
